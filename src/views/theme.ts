@@ -1,0 +1,86 @@
+import { StyleSheet } from "react-native";
+export const colors = {
+  background: "#F7F1E8",
+  paper: "#FFFCF8",
+  ink: "#211A22",
+  muted: "#817383",
+  primary: "#622A9F",
+  pale: "#EEE1F6",
+  border: "#E4D7D1",
+  dark: "#31203C",
+  danger: "#B23E49",
+  dangerPale: "#FCE9E8",
+};
+export const fonts = {
+  regular: "Lato_400Regular",
+  bold: "Lato_700Bold",
+  heavy: "Lato_900Black",
+};
+export const styles = StyleSheet.create({
+  screen: { flex: 1, backgroundColor: colors.background },
+  content: {
+    padding: 22,
+    paddingBottom: 32,
+    gap: 20,
+    width: "100%",
+    maxWidth: 620,
+    alignSelf: "center",
+  },
+  row: { flexDirection: "row", alignItems: "center", gap: 10 },
+  between: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: 10,
+  },
+  title: {
+    fontFamily: fonts.heavy,
+    fontSize: 34,
+    color: colors.ink,
+    letterSpacing: -0.7,
+  },
+  subtitle: {
+    fontFamily: fonts.regular,
+    fontSize: 14,
+    color: colors.muted,
+    lineHeight: 21,
+  },
+  section: { fontFamily: fonts.bold, fontSize: 17, color: colors.ink },
+  text: { fontFamily: fonts.regular, fontSize: 15, color: colors.ink },
+  small: {
+    fontFamily: fonts.regular,
+    fontSize: 12,
+    color: colors.muted,
+    lineHeight: 18,
+  },
+  bold: { fontFamily: fonts.bold, color: colors.ink },
+  card: {
+    backgroundColor: colors.paper,
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 16,
+    overflow: "hidden",
+  },
+  footer: {
+    padding: 20,
+    borderTopWidth: 1,
+    borderColor: colors.border,
+    backgroundColor: colors.paper,
+    gap: 14,
+  },
+  divider: { height: 1, backgroundColor: colors.border },
+  pageHeader: {
+    height: 58,
+    paddingHorizontal: 16,
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+  },
+  iconButton: {
+    width: 44,
+    height: 44,
+    alignItems: "center",
+    justifyContent: "center",
+    borderRadius: 13,
+  },
+});

@@ -1,0 +1,56 @@
+MOLDART — VALIDAÇÃO DA ENTREGA
+
+Projeto: /Users/filipi/Documents/Code/Estudos/moldart
+Tecnologia: React Native 0.88.1, Expo SDK 58, TypeScript, Expo Router.
+Arquitetura: Models + Views + ViewModels, serviços de armazenamento e fotos.
+
+Verificações executadas:
+- npm run typecheck: aprovado.
+- npm run lint: aprovado, sem avisos.
+- npm test: sete testes aprovados.
+- npx expo-doctor: 20 de 20 verificações aprovadas.
+- npx expo export --platform all: bundles Android, iOS e web gerados.
+- Revisão visual: telas em viewport de 390 x 844, com cores, imagens, logo,
+  cartões, abas, formulário em etapas e painel de filamentos do PDF.
+
+Fluxos automatizados no Chrome:
+- Busca de produtos pelo título.
+- Edição de produto e composição de custos.
+- Preço opcional com lucro e margem em branco.
+- Venda abaixo do custo com prejuízo e margem negativa.
+- Gravação e recuperação dos dados após recarregar.
+- Edição de preço e estoque de filamento.
+- Preservação dos parâmetros dos produtos ao editar filamentos e configurações.
+- Recálculo explícito com valores atuais e salvamento da nova cópia dos custos.
+- Aplicação do custo adicional padrão em um novo produto.
+- Rejeição de minutos fora de 0 a 59 e margem desejada igual a 100%.
+- Novo orçamento sem consumir estoque.
+- Cadastro de filamento com saldo zero e nome de cor visível.
+- Seleção de foto de arquivo local, gravação como data URI na versão web
+  e recuperação do produto após recarregar.
+- Nenhum erro JavaScript de página durante os fluxos.
+
+Teste do exemplo Mini Jesus:
+Filamento R$ 7,50; impressora R$ 4,25; acabamento R$ 6,00; adicional R$ 1,50.
+Total R$ 19,25; sugestão com 20% R$ 24,07.
+Venda R$ 25,00; lucro R$ 5,75; margem 23,0%.
+
+Limites da verificação:
+Não foi conectado um aparelho físico. A galeria e a cópia de arquivos em
+Android/iOS foram verificadas por tipos e compilação, mas a interação nativa
+com permissões, teclado e Expo Go precisa ser conferida no próprio celular.
+Os bundles exportados são JavaScript/Hermes, não instaladores APK/IPA.
+
+Dependências:
+O npm audit encontrou três avisos moderados associados à cadeia
+expo > @expo/fingerprint > minimatch. A correção automática proposta pelo npm
+é regressiva (Expo 52) e incompatível com o SDK solicitado para esta entrega.
+Nenhuma atualização forçada foi aplicada. Não houve avisos altos ou críticos.
+
+Como executar:
+cd /Users/filipi/Documents/Code/Estudos/moldart
+npm install
+npm start
+
+Abra o QR code no Expo Go compatível com SDK 58, na mesma rede do computador.
+Consulte o README.md para a estrutura e as regras de persistência.
